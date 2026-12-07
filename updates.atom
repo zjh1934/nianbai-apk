@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>念白 · 安装包更新</title>
   <id>https://github.com/zjh1934/nianbai/releases</id>
-  <link rel="self" type="application/atom+xml" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/updates.atom"/>
+  <link rel="self" type="application/atom+xml" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk@main/updates.atom"/>
   <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases"/>
   <updated>2026-12-07T18:09:43Z</updated>
   <entry>
