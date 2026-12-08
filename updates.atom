@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>念白 · 安装包更新</title>
+  <title>声册 · 安装包更新</title>
   <id>https://github.com/zjh1934/nianbai/releases</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/zjh1934/nianbai-apk/main/updates.atom"/>
   <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases"/>
-  <updated>2026-12-08T14:01:04Z</updated>
+  <updated>2026-12-08T15:46:56Z</updated>
   <entry>
-    <title>念白 v0.7.1</title>
-    <id>https://github.com/zjh1934/nianbai/releases/tag/v0.7.1</id>
-    <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases/tag/v0.7.1"/>
-    <link rel="enclosure" type="application/vnd.android.package-archive" length="13570052" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/nianbai-v0.7.1.apk"/>
-    <updated>2026-12-08T14:01:04Z</updated>
-    <summary>念白 v0.7.1 · nianbai-v0.7.1.apk · 13570052 字节。</summary>
-    <content type="text">念白 v0.7.1 最新安装包</content>
+    <title>声册 v0.7.2</title>
+    <id>https://github.com/zjh1934/nianbai/releases/tag/v0.7.2</id>
+    <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases/tag/v0.7.2"/>
+    <link rel="enclosure" type="application/vnd.android.package-archive" length="13552976" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/nianbai-v0.7.2.apk"/>
+    <updated>2026-12-08T15:46:56Z</updated>
+    <summary>声册 v0.7.2 · nianbai-v0.7.2.apk · 13552976 字节。</summary>
+    <content type="text">声册 v0.7.2 最新安装包</content>
   </entry>
 </feed>
