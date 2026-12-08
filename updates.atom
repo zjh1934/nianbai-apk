@@ -2,15 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>念白 · 安装包更新</title>
   <id>https://github.com/zjh1934/nianbai/releases</id>
-  <link rel="self" type="application/atom+xml" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk@main/updates.atom"/>
+  <link rel="self" type="application/atom+xml" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/updates.atom"/>
   <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases"/>
-  <updated>2026-12-08T06:22:01Z</updated>
+  <updated>2026-12-08T06:26:07Z</updated>
   <entry>
     <title>念白 v0.1.16</title>
     <id>https://github.com/zjh1934/nianbai/releases/tag/v0.1.16</id>
     <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases/tag/v0.1.16"/>
     <link rel="enclosure" type="application/vnd.android.package-archive" length="9650687" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/nianbai-v0.1.16.apk"/>
-    <updated>2026-12-08T06:22:01Z</updated>
+    <updated>2026-12-08T06:26:07Z</updated>
     <summary>念白 v0.1.16 · nianbai-v0.1.16.apk · 9650687 字节。</summary>
     <content type="text">念白 v0.1.16 最新安装包</content>
   </entry>
