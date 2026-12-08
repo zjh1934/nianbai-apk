@@ -4,14 +4,14 @@
   <id>https://github.com/zjh1934/nianbai/releases</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/zjh1934/nianbai-apk/main/updates.atom"/>
   <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases"/>
-  <updated>2026-12-08T08:48:20Z</updated>
+  <updated>2026-12-08T09:19:18Z</updated>
   <entry>
-    <title>念白 v0.2.1</title>
-    <id>https://github.com/zjh1934/nianbai/releases/tag/v0.2.1</id>
-    <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases/tag/v0.2.1"/>
-    <link rel="enclosure" type="application/vnd.android.package-archive" length="13094258" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/nianbai-v0.2.1.apk"/>
-    <updated>2026-12-08T08:48:20Z</updated>
-    <summary>念白 v0.2.1 · nianbai-v0.2.1.apk · 13094258 字节。</summary>
-    <content type="text">念白 v0.2.1 最新安装包</content>
+    <title>念白 v0.3.0</title>
+    <id>https://github.com/zjh1934/nianbai/releases/tag/v0.3.0</id>
+    <link rel="alternate" type="text/html" href="https://github.com/zjh1934/nianbai/releases/tag/v0.3.0"/>
+    <link rel="enclosure" type="application/vnd.android.package-archive" length="13241711" href="https://cdn.jsdelivr.net/gh/zjh1934/nianbai-apk/nianbai-v0.3.0.apk"/>
+    <updated>2026-12-08T09:19:18Z</updated>
+    <summary>念白 v0.3.0 · nianbai-v0.3.0.apk · 13241711 字节。</summary>
+    <content type="text">念白 v0.3.0 最新安装包</content>
   </entry>
 </feed>
